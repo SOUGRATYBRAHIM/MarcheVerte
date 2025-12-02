@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسيرة الخضراء – ملحمة وطنية خالدة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <button id="scrollToTopBtn" aria-label="الرجوع إلى الأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Chatbot widget -->
+    <div id="mv-widget">
+        <button id="mv-toggle" aria-label="فتح الدردشة">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png" alt="bot">
+            <span id="mv-badge">💬</span>
+        </button>
+
+        <div id="mv-panel" aria-hidden="true">
+            <div class="mv-header">
+                <div class="mv-title">Chatbot - المسيرة الخضراء</div>
+                <div class="mv-controls">
+                    <button id="mv-theme" title="تبديل الوضع">🌙</button>
+                    <button id="mv-close" title="إغلاق">✖</button>
+                </div>
+            </div>
+
+            <div id="mv-body">
+                <div class="mv-message mv-bot">
+                    <img class="mv-avatar" src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png" alt="bot">
+                    <div class="mv-text">
+                        السلام عليكم انا هنا لتقديم معلومات حول المسيرة الخضراء<br>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mv-input-area">
+                <input id="mv-input" type="text" placeholder="كتب سؤالك...">
+                <button id="mv-send">إرسال</button>
+            </div>
+
+            <div class="mv-footer">© المسيرة الخضراء</div>
+        </div>
+    </div>
+
+    <header id="hero" class="hero-section">
+        <div class="logo-container">
+            <img src="images/OFPPT.png" alt="شعار OFPPT" class="ofppt-logo">
+        </div>
+
+        <div class="hero-content">
+            <h1 data-aos="fade-up" data-aos-delay="200">المسيرة الخضراء – ملحمة وطنية خالدة</h1>
+            <p data-aos="fade-up" data-aos-delay="400">احتفال بوحدة الأمة المغربية وإبداع شباب المعهد المتخصص
+                للتكنولوجيا التطبيقية أساكا</p>
+            <a href="#about" class="cta-button" data-aos="fade-up" data-aos-delay="600">
+                استكشف أكثر <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 data-aos="fade-right">عن المسيرة الخضراء 🇲🇦</h2>
+            <div class="about-content">
+                <p data-aos="fade-up">
+                    المسيرة الخضراء هي حدث تاريخي مفصلي في تاريخ المملكة المغربية، وقع في 6 نونبر 1975. كانت مسيرة
+                    سلمية ضخمة، دعا إليها جلالة الملك الحسن الثاني طيب الله ثراه، لتحرير الأقاليم الجنوبية للمغرب.
+                    شارك فيها 350.000 مواطن ومواطنة، يتقدمون حاملين المصاحف الشريفة والأعلام المغربية، في مظهر غير
+                    مسبوق للوحدة الوطنية والتضحية.
+                </p>
+                <p data-aos="fade-up" data-aos-delay="100">
+                    لم تكن مجرد مسيرة، بل كانت عبقرية سلمية أذهلت العالم، واستخدم فيها المغرب القوة المعنوية
+                    والإرادة الشعبية عوضاً عن السلاح. تُعتبر المسيرة الخضراء رمزاً لانتهاء الحقبة الاستعمارية في تلك
+                    المناطق وتأكيداً لسيادة المغرب على كامل ترابه.
+                </p>
+                <img src="images/marche2.jpg" alt="صورة تاريخية للمسيرة الخضراء" class="about-image" data-aos="zoom-in"
+                    data-aos-delay="200">
+                <img src="images/quran.jpeg" alt="صورة تاريخية للمسيرة الخضراء" class="about-image" data-aos="zoom-in"
+                    data-aos-delay="200">
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline-section" class="section timeline-section">
+        <div class="container">
+            <h2>مسار القضية الوطنية</h2>
+            <p class="timeline-intro">منذ الانطلاقة المظفرة سنة 1975، سجلت المملكة المغربية عدة محطات مفصلية لترسيخ
+                سيادتها على أقاليمها الجنوبية.</p>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-item left" data-aos="fade-left" data-aos-delay="100">
+                    <div class="timeline-content">
+                        <h3>1975 - الانطلاقة التاريخية</h3>
+                        <p>المسيرة الخضراء المظفرة واجتياز الحدود، وتوقيع اتفاقية مدريد لإنهاء الوجود الإسباني في
+                            المنطقة.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right" data-aos="fade-right" data-aos-delay="250">
+                    <div class="timeline-content">
+                        <h3>1991 - إعلان وقف إطلاق النار</h3>
+                        <p>دخول خطة الأمم المتحدة حيز التنفيذ وإعلان وقف إطلاق النار برعاية بعثة المينورسو.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left" data-aos="fade-left" data-aos-delay="400">
+                    <div class="timeline-content">
+                        <h3>2007 - مقترح الحكم الذاتي (المبادرة التاريخية)</h3>
+                        <p>تقديم المملكة المغربية لمبادرة الحكم الذاتي تحت السيادة المغربية كحل سياسي وواقعي للنزاع.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right" data-aos="fade-right" data-aos-delay="550">
+                    <div class="timeline-content">
+                        <h3>2020 - الاعتراف الدولي وافتتاح القنصليات</h3>
+                        <p>الولايات المتحدة الأمريكية تعترف بالسيادة المغربية الكاملة على الصحراء، وتزايد عدد الدول التي
+                            تفتح قنصلياتها في مدينتي العيون والداخلة.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left last-event" data-aos="fade-left" data-aos-delay="700">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--color-green);">أكتوبر 2025 - قرار مجلس الأمن 2797</h3>
+                        <p>تجديد ولاية المينورسو وتأكيد مجلس الأمن الدولي على أن **مقترح الحكم الذاتي هو الحل الجدي
+                            والواقعي وذي المصداقية** لتسوية النزاع.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fun-facts" class="section facts-section">
+        <div class="container">
+            <h2 data-aos="fade-left">هل تعلم؟</h2>
+            <div class="fact-cards">
+                <div class="fact-card" data-aos="flip-up" data-aos-delay="0">
+                    <i class="fas fa-users icon-green"></i>
+                    <h3>عدد المشاركين</h3>
+                    <p>شارك في المسيرة 350,000 مواطن، منهم 10% من النساء، تعبيراً عن التلاحم.</p>
+                </div>
+                <div class="fact-card" data-aos="flip-up" data-aos-delay="100">
+                    <i class="fas fa-calendar-alt icon-red"></i>
+                    <h3>تاريخ الانطلاق</h3>
+                    <p>انطلقت المسيرة في 6 نوفمبر 1975، وهو يوم يُحتفل به كعيد وطني كل سنة.</p>
+                </div>
+                <div class="fact-card" data-aos="flip-up" data-aos-delay="200">
+                    <i class="fas fa-mosque icon-green"></i>
+                    <h3>الرمزية الدينية</h3>
+                    <p>حمل المشاركون المصاحف الشريفة للدلالة على الطابع السلمي والحقوقي للمسيرة.</p>
+                </div>
+                <div class="fact-card" data-aos="flip-up" data-aos-delay="300">
+                    <i class="fas fa-flag icon-red"></i>
+                    <h3>الرمزية الوطنية</h3>
+                    <p>تخطى المشاركون خط العرض 27 حاملين الأعلام، بدون أي مواجهة عسكرية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote-section" class="section quote-section parallax-bg">
+        <div class="container" data-aos="zoom-in">
+            <h2>كلمة خالدة</h2>
+            <blockquote class="king-quote">
+                "شعبي العزيز، غدا إن شاء الله ستخترق الحدود، غدا إن شاء الله ستنطلق المسيرة، غدا إن شاء الله ستطؤون أرضا
+                من أراضيكم،
+                وستلمسون رملاً من رمالكم وستقبلون أرضًا من وطنكم العزيز"
+                <cite>— المغفور له الملك الحسن الثاني*</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="messages" class="section interactive-section">
+        <div class="container">
+            <h2 data-aos="fade-right">رسالة من شباب اليوم ✍️</h2>
+            <p data-aos="fade-right" data-aos-delay="100">اكتب رسالتك للمغرب في ذكرى المسيرة الخضراء، لنُظهر مدى
+                اعتزازنا بالوطن.</p>
+
+            <div class="message-form" data-aos="fade-up">
+                <input type="text" id="name-input" placeholder="ادخل اسمك هنا" required>
+                <textarea id="message-input" placeholder="رسالتك الخالدة هنا..."></textarea>
+                <button id="submit-message" class="cta-button" type="button">أرسل الرسالة</button>
+            </div>
+
+            <div id="messages-display" class="messages-display"></div>
+        </div>
+    </section>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <i class="fas fa-check-circle modal-icon"></i>
+            <h3 id="modal-title">تم إرسال رسالتك بنجاح!</h3>
+            <p id="modal-message">شكراً لمشاركتك في الاحتفال بهذه الملحمة الوطنية الخالدة.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>تحضير من ابراهيم سكراتي | شعبة التطوير الرقمي | ISTA ASSAKA</p>
+            <div class="social-icons">
+                <a href="https://web.facebook.com/brahim.sougraty.3/" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/brahim_sougraty/" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/brahim-sougraty/" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:brahimsougraty@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
